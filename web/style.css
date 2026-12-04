@@ -84,3 +84,26 @@ footer {
   color: var(--graphite);
 }
 footer a { margin-right: 16px; }
+
+/* Guides and the get page: the same masthead, rules and ledger rows as our posts
+   (growth/BRAND.md), so a parent who taps through from a post lands on the same page. */
+.mast { display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--ink); }
+.mast .wordmark { font-size: 24px; }
+.mast .meta { font-size: 15px; color: var(--graphite); }
+.kicker { font-size: 17px; color: var(--graphite); margin: 40px 0 0; }
+.kicker + h1 { margin-top: 8px; }
+.ledger { border-bottom: 0.5px solid var(--hairline); margin: 16px 0 24px; padding: 0; list-style: none; }
+.ledger li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin: 0; padding: 14px 0; border-top: 0.5px solid var(--hairline); color: var(--ink); }
+.ledger li span { color: var(--graphite); font-size: 15px; white-space: nowrap; }
+.cta { margin: 40px 0; padding: 24px 0; border-top: 1px solid var(--ink); border-bottom: 0.5px solid var(--hairline); }
+.cta h2 { margin-top: 0; }
+.cta .btn, .cta button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border: 0; border-radius: 4px; background: var(--ink); color: var(--paper); font-weight: 600; font-size: 17px; text-decoration: none; cursor: pointer; }
+.cta button:disabled { opacity: 0.6; }
+.cta-download { margin: 16px 0 8px; }
+.cta-form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cta-form input[type=email] { flex: 1 1 220px; min-height: 52px; padding: 0 14px; border: 1px solid var(--graphite); border-radius: 4px; background: var(--paper); color: var(--ink); font-size: 17px; }
+.cta-form .hp { position: absolute; left: -9999px; }
+.cta-msg { flex-basis: 100%; min-height: 1.4em; margin: 4px 0 0; font-size: 15px; }
+.cta-fine { font-size: 15px; }
+.art { width: 120px; height: 110px; display: block; margin: 8px 0 0 auto; }
+.art path { fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }

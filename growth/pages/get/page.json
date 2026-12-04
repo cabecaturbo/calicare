@@ -1,0 +1,12 @@
+{
+  "id": "page-get",
+  "no": 0,
+  "pillar": "app",
+  "link": "/get",
+  "caption": "Link preview for /get.",
+  "pin_title": "Cali Care: your child's care plan, organized",
+  "pin_description": "A daily checklist from your provider's plan, and one-tap logging. For iPhone.",
+  "slides": [
+    {"t": "cover", "kicker": "For parents of kids with eczema", "headline": "Your child's care plan, organized.", "lede": "A daily checklist from your provider's plan, and logging that takes one tap.", "art": "sun"}
+  ]
+}

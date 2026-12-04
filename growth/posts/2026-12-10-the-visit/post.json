@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-10-the-visit",
+  "no": 3,
+  "pillar": "visit",
+  "theme": "day",
+  "link": "/get",
+  "slides": [
+    {
+      "t": "cover",
+      "kicker": "Before your child's next skin appointment",
+      "headline": "What to bring to the visit, on one page.",
+      "lede": "Appointments go fast. These are worth having with you.",
+      "art": "flower"
+    },
+    {
+      "t": "ledger",
+      "headline": "Worth having with you",
+      "rows": [
+        [
+          "How the nights went",
+          "last few weeks"
+        ],
+        [
+          "How the skin looked, day to day",
+          "calm to rough"
+        ],
+        [
+          "What you use now",
+          "products, steps"
+        ],
+        [
+          "What changed, and when",
+          "soap, food"
+        ],
+        [
+          "Your questions, written down",
+          "before you go"
+        ]
+      ]
+    },
+    {
+      "t": "screen",
+      "headline": "Cali Care puts it on one page for you.",
+      "shot": "progress-week.jpg",
+      "caption": "Tap Share with provider to send a summary before the visit."
+    },
+    {
+      "t": "end",
+      "headline": "Your child's care plan, organized.",
+      "lede": "Made by a parent of a child with eczema. Free, for iPhone.",
+      "cta": "Get Cali Care",
+      "where": "Link in bio",
+      "art": "flower"
+    }
+  ],
+  "caption": "Skin appointments go fast, and it's hard to remember how the last few weeks actually went.\n\nWorth having with you: how the nights went, how the skin looked day to day, what you're using now, what changed and when, and your questions, written down before you go.\n\nSave this for your next visit. If you'd rather not keep it all in your head, Cali Care puts it on one page for you. Link in bio.",
+  "hashtags": [
+    "eczema",
+    "eczemaparents",
+    "eczemakids",
+    "atopicdermatitis"
+  ],
+  "pin_title": "What to bring to your child's eczema appointment",
+  "pin_description": "A simple list for your child's next skin visit: how the nights went, how the skin looked day to day, what you use now, what changed and when, and your questions. Cali Care can put it all on one page for you."
+}

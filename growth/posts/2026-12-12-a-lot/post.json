@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-12-a-lot",
+  "no": 4,
+  "pillar": "parent",
+  "theme": "day",
+  "link": "/get",
+  "slides": [
+    {
+      "t": "quote",
+      "headline": "You're not doing it wrong. Eczema is a lot to keep track of.",
+      "lede": "Nights, steps, foods, products, appointments. No wonder it's hard to remember what changed.",
+      "art": "lamp"
+    },
+    {
+      "t": "ledger",
+      "headline": "The things that are hardest to remember",
+      "rows": [
+        [
+          "When the rough nights started",
+          ""
+        ],
+        [
+          "What changed that week",
+          ""
+        ],
+        [
+          "Which products you stopped, and why",
+          ""
+        ],
+        [
+          "What the plan said to do next",
+          ""
+        ]
+      ],
+      "note": "Write them down once, the moment they happen. That's all tracking is."
+    },
+    {
+      "t": "end",
+      "headline": "Your child's care plan, organized.",
+      "lede": "Made by a parent of a child with eczema. Free, for iPhone.",
+      "cta": "Get Cali Care",
+      "where": "Link in bio",
+      "art": "lamp"
+    }
+  ],
+  "caption": "If you feel like you can't keep it all straight, you're not doing it wrong. Eczema care is a lot: nights, steps, foods, products, appointments.\n\nThe hardest things to remember are usually when the rough nights started, what changed that week, and what the plan said to do next. Writing them down once, the moment they happen, is all tracking really is.\n\nWe made Cali Care so that takes one tap. Link in bio.",
+  "hashtags": [
+    "eczema",
+    "eczemaparents",
+    "eczemakids",
+    "eczemamom"
+  ],
+  "pin_title": "Eczema care is a lot to keep track of",
+  "pin_description": "Nights, steps, foods, products, appointments. The hardest things to remember are when rough nights started and what changed that week. Writing them down once, the moment they happen, is all tracking is. Cali Care makes it one tap."
+}

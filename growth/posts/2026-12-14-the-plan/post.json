@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-14-the-plan",
+  "no": 5,
+  "pillar": "plan",
+  "theme": "day",
+  "link": "/get",
+  "slides": [
+    {
+      "t": "cover",
+      "kicker": "Whatever plan your provider gave you",
+      "headline": "Turn the care plan into a simple daily checklist.",
+      "lede": "Conventional or natural, it organizes the plan you already have. It never adds advice of its own.",
+      "art": "sprout"
+    },
+    {
+      "t": "ledger",
+      "headline": "How it works",
+      "rows": [
+        [
+          "Bring in your plan",
+          "photo or PDF"
+        ],
+        [
+          "Check the steps it found",
+          "you confirm"
+        ],
+        [
+          "Tick them off each day",
+          "one tap"
+        ],
+        [
+          "See what changed, and when",
+          "Progress"
+        ]
+      ]
+    },
+    {
+      "t": "screen",
+      "headline": "Then the day takes care of itself.",
+      "shot": "today-day.jpg",
+      "caption": "Today shows what's next, and logging is one tap."
+    },
+    {
+      "t": "end",
+      "headline": "Your child's care plan, organized.",
+      "lede": "Made by a parent of a child with eczema. Free, for iPhone.",
+      "cta": "Get Cali Care",
+      "where": "Link in bio",
+      "art": "sprout"
+    }
+  ],
+  "caption": "Care plans come as a handout, a PDF, a photo of a whiteboard, or a list of notes from three different people.\n\nCali Care turns whatever plan your provider gave you into a simple daily checklist. You check each step it found, then tick them off with one tap. It never adds advice of its own. Conventional or natural, it's your plan, organized.\n\nLink in bio.",
+  "hashtags": [
+    "eczema",
+    "eczemaparents",
+    "eczemakids",
+    "atopicdermatitis"
+  ],
+  "pin_title": "Turn your child's eczema care plan into a daily checklist",
+  "pin_description": "Bring in the plan your provider gave you as a photo or PDF, confirm the steps, and tick them off each day with one tap. Cali Care never adds advice of its own. Conventional or natural, it's your plan, organized. For iPhone."
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://calicare.vercel.app/sitemap.xml

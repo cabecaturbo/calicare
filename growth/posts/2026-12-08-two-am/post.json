@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-08-two-am",
+  "no": 2,
+  "pillar": "night",
+  "theme": "night",
+  "link": "/get",
+  "slides": [
+    {
+      "t": "quote",
+      "headline": "It's 2 AM, they're scratching, and you're meant to write it down.",
+      "lede": "Tracking that fits a tired parent with one free hand.",
+      "art": "moon"
+    },
+    {
+      "t": "screen",
+      "headline": "One tap. Back to bed.",
+      "shot": "today-night.jpg",
+      "caption": "At night the app goes dark and the Log button gets big."
+    },
+    {
+      "t": "ledger",
+      "headline": "What that one tap saves",
+      "rows": [
+        [
+          "The time it happened",
+          "2:14 AM"
+        ],
+        [
+          "Which child",
+          "if you have two"
+        ],
+        [
+          "Who logged it",
+          "you or partner"
+        ],
+        [
+          "Saved on your phone",
+          "works offline"
+        ]
+      ],
+      "note": "In the morning, you see the whole night at a glance."
+    },
+    {
+      "t": "end",
+      "headline": "Your child's care plan, organized.",
+      "lede": "Made by a parent of a child with eczema. Free, for iPhone.",
+      "cta": "Get Cali Care",
+      "where": "Link in bio",
+      "art": "moon"
+    }
+  ],
+  "caption": "2 AM, scratching again, and somehow you're supposed to remember all of this for the next appointment.\n\nCali Care logs it with one tap from your Home Screen. No typing, nothing bright, and it works offline. In the morning you can see the whole night at a glance.\n\nMade by a parent who does the 2 AM shift too. Link in bio.",
+  "hashtags": [
+    "eczema",
+    "eczemaparents",
+    "eczemababy",
+    "eczemakids"
+  ],
+  "pin_title": "Tracking your child's eczema at 2 AM, with one tap",
+  "pin_description": "Night wake-ups are the hardest thing to remember at the appointment. Cali Care logs them with one tap from your Home Screen, works offline, and shows the whole night in the morning. For iPhone."
+}

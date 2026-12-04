@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-07-eczemawise",
+  "no": 1,
+  "pillar": "switching",
+  "theme": "day",
+  "link": "/eczemawise",
+  "slides": [
+    {
+      "t": "cover",
+      "kicker": "If you track your child's eczema in EczemaWise",
+      "headline": "EczemaWise closes on December 18.",
+      "lede": "What to do before then, and a calm place to keep going.",
+      "art": "lamp"
+    },
+    {
+      "t": "ledger",
+      "headline": "Before December 18",
+      "rows": [
+        [
+          "Download your health report",
+          "in EczemaWise"
+        ],
+        [
+          "Save it somewhere you'll find it",
+          "Files or email"
+        ],
+        [
+          "Bring it to your next visit",
+          "your history"
+        ]
+      ],
+      "note": "After that date the app leaves the App Store and the login goes away."
+    },
+    {
+      "t": "screen",
+      "headline": "Then pick up where you are, in one tap.",
+      "shot": "today-day.jpg",
+      "caption": "Your care plan as a daily checklist. One tap to log."
+    },
+    {
+      "t": "end",
+      "headline": "Your child's care plan, organized.",
+      "lede": "Made by a parent of a child with eczema. Free, for iPhone.",
+      "cta": "Get Cali Care",
+      "where": "Link in bio",
+      "art": "sun"
+    }
+  ],
+  "caption": "EczemaWise is closing on December 18. If you've been tracking your child's skin there, download your health report this week so your history comes with you.\n\nThen, if you want a calm place to keep going: Cali Care turns the plan your provider gave you into a simple daily checklist, and logging takes one tap. It's free, and it was made by a parent who tracks this every night too.\n\nLink in bio.",
+  "hashtags": [
+    "eczema",
+    "eczemaparents",
+    "eczemakids",
+    "atopicdermatitis"
+  ],
+  "pin_title": "EczemaWise is closing December 18: what to do before then",
+  "pin_description": "EczemaWise closes on December 18, 2026. Download your health report before then so your child's history comes with you, then keep tracking in Cali Care: your care plan as a daily checklist, and one-tap logging. Free on iPhone."
+}

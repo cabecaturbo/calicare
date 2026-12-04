@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../web/tokens.css">
+<link rel="stylesheet" href="kit.css">
+<script src="ink.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+// Renders one slide from window.SLIDE = {t, size, theme, no, page, total, footer, ...}.
+// Templates: cover, ledger, screen, quote, end. Nothing else is allowed (growth/BRAND.md).
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function art(kind, small) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 100 92"); svg.setAttribute("class", "art" + (small ? " small" : ""));
+  (INK[kind] || []).forEach(d => { const p = document.createElementNS(ns, "path"); p.setAttribute("d", d); svg.appendChild(p); });
+  return svg;
+}
+function headline(text, size) { return el("h1", "headline" + (size ? " " + size : ""), text); }
+function render(s) {
+  const page = el("div", `page ${s.theme || "day"} size-${s.size || "post"}`);
+  const mast = el("div", "mast");
+  mast.append(el("span", "wordmark", "Cali Care"), el("span", "issue", s.no ? `No. ${s.no}` : ""));
+  page.append(mast);
+
+  if (s.t === "cover") {
+    const b = el("div", "body");
+    if (s.kicker) b.append(el("p", "kicker", s.kicker));
+    b.append(headline(s.headline, s.hsize));
+    if (s.lede) b.append(el("p", "lede muted", s.lede));
+    if (s.art) b.append(art(s.art));
+    page.append(b);
+  } else if (s.t === "ledger") {
+    const b = el("div", "body");
+    b.append(headline(s.headline, s.hsize || "m"));
+    const l = el("div", "ledger");
+    (s.rows || []).forEach(r => { const row = el("div", "row"); row.append(el("span", "t", r[0])); if (r[1]) row.append(el("span", "m", r[1])); l.append(row); });
+    b.append(l);
+    if (s.note) b.append(el("p", "lede muted", s.note));
+    page.append(b);
+  } else if (s.t === "screen") {
+    const b = el("div", "body top"); b.style.flex = "none"; b.style.paddingBottom = "40px";
+    b.append(headline(s.headline, s.hsize || "s"));
+    page.append(b);
+    const wrap = el("div", "screen-wrap");
+    const phone = el("div", "phone" + (s.hole ? " hole" : ""));
+    if (s.hole) page.classList.add("has-hole");
+    else { const img = el("img"); img.src = "../../web/shots/" + s.shot; phone.append(img); }
+    wrap.append(phone); page.append(wrap);
+    if (s.caption) { const c = el("p", "caption", s.caption); c.style.padding = "28px 0 24px"; page.append(c); }
+  } else if (s.t === "quote") {
+    const b = el("div", "body");
+    b.append(el("p", "headline m", s.headline));
+    if (s.lede) b.append(el("p", "lede muted", s.lede));
+    if (s.art) b.append(art(s.art, true));
+    page.append(b);
+  } else if (s.t === "end") {
+    const b = el("div", "body");
+    b.append(headline(s.headline || "Cali Care", s.hsize || "m"));
+    b.append(el("p", "lede", s.lede || "Your child's care plan, organized. Logging takes one tap."));
+    const l = el("div", "ledger");
+    [[s.cta || "Free on iPhone", s.where || "Link in bio"]].forEach(r => { const row = el("div", "row"); row.append(el("span", "t", r[0]), el("span", "m", r[1])); l.append(row); });
+    b.append(l);
+    if (s.art) b.append(art(s.art, true));
+    page.append(b);
+  }
+
+  const foot = el("div", "foot");
+  foot.append(el("span", "", s.footer || "Cali Care · Not medical advice"), el("span", "", s.total > 1 ? `${s.page}/${s.total}` : ""));
+  page.append(foot);
+  document.getElementById("root").replaceChildren(page);
+}
+if (window.SLIDE) render(window.SLIDE);
+</script>
+</body>
+</html>
